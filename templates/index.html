@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Animal Detection</title>
+    <style>
+        body {
+            background-color: #f7f8fc;
+            font-family: 'Segoe UI', sans-serif;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        header {
+            padding: 20px;
+            background: #ffffff;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+
+        h1, h3 {
+            margin: 10px 0;
+        }
+
+        h3 {
+            color: #663399; /* Classic purple */
+            font-weight: bold;
+        }
+
+        .video-container {
+            margin-top: 40px;
+        }
+
+        .video-stream {
+            border-radius: 10px;
+            border: 3px solid #663399;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>AI Animal Detection System</h1>
+        <h3>Md Mustafa G</h3>
+    </header>
+
+    <div class="video-container">
+        <!-- Proper way to show Flask frame stream -->
+        <img src="{{ url_for('video') }}" class="video-stream" width="720" />
+    </div>
+
+</body>
+</html>

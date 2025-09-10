@@ -1,0 +1,3 @@
+name = int(input('enter your name: ' ))
+fav_color = input ('enter your f color: ' )
+print (name + ' likes' + fav_color)
